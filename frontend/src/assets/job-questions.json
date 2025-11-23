@@ -1,0 +1,57 @@
+{
+	"questions": [  
+    {  
+      "question": "Does your job need any degrees or diplomas?",  
+      "answer": "In many cases a high school diploma is enough, but for more advanced roles you would need a degree or certification in construction, engineering, or architecture."  
+    },  
+    {  
+      "question": "Is it a creative job?",  
+      "answer": "No."  
+    },  
+    {  
+      "question": "If this job would be a food, what food would it be?",  
+      "answer": "A plain, well‑cooked boiled egg — simple, reliable, no‑nonsense, and fundamental."
+    },  
+    {  
+      "question": "Does your job need any physical work?",  
+      "answer": "No, but it is an on-site job."  
+    },
+    {  
+      "question": "Do you create something?",  
+      "answer": "No — I mostly inspect, evaluate, and report rather than build or create."  
+    },  
+    {  
+      "question": "Can AI or a computer do this job?",  
+      "answer": "It can help in my work, but it's not able to do what I have to do."  
+    },  
+    {  
+      "question": "Is it a dangerous job?",  
+      "answer": "Yes — there are risks like falls, exposure to hazards, or working in tight spaces."  
+    },  
+    {  
+      "question": "Do you create a specific product?",  
+      "answer": "No."  
+    },  
+    {  
+      "question": "Do you oversee people on your job?",  
+      "answer": "No, but I oversee their work."  
+    },  
+    {  
+      "question": "Do you wear any special equipment on your job?",  
+      "answer": "Yes, I do need to wear protective equipment and sometimes fall‑protection equipment as well."  
+    },  
+    {  
+      "question": "Is this a specific job?",  
+      "answer": "It is a specific job in the domain and it can also be spread into different categories."  
+    },  
+    {  
+      "question": "Is it a corporate job?",  
+      "answer": "It can be, but I mostly work for local governments."  
+    },  
+    {  
+      "question": "Do you work on any technology?",  
+      "answer": "No."  
+    }  
+  ],
+  "answer": "Building Inspector"
+}
